@@ -50,6 +50,10 @@ erDiagram
  s[Session]{
    string id PK
    string userId FK
+   DateTime expiresAt
+   string token
+   string ipToken
+   string userAgent
  }
  t[Term]{
    string id PK
