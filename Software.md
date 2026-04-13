@@ -17,13 +17,13 @@ erDiagram
    string userId FK
    string accountId
    string providerId
-   string accessToken
-   string refreshToken
-   string idToken
-   DateTime accessTokenExpiresAt
-   DateTime refreshTokenExpiresAt
-   string scope
-   string password
+   string? accessToken
+   string? refreshToken
+   string? idToken
+   DateTime? accessTokenExpiresAt
+   DateTime? refreshTokenExpiresAt
+   string? scope
+   string? password
  }
  ca[ContactAddress]{
    string id PK
