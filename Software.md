@@ -31,7 +31,7 @@ erDiagram
  cd one to zero or many ri : has
  u one to zero or many ri : has
  u one to zero or many ct : has
- cd zero or many to one or many ct : has
+ ct one or many to zero or many cd : belongs_to
 ```
 
 ### Enums
