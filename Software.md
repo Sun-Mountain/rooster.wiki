@@ -7,7 +7,7 @@
 ```mermaid
 erDiagram
   cc[ClientClass] {
-    string id PK "classId"
+    string id PK
   }
   cd[ClassDetail] {
     string id PK
@@ -21,5 +21,9 @@ erDiagram
     string[] teacherIds
     string[] rosterIds
   }
+  t[Term] {
+    string id PK
+  }
+  cd ||--|| cc : has
   cd ||--|| cc : has
 ```
