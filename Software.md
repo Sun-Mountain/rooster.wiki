@@ -19,5 +19,5 @@ erDiagram
     string[] teacherIds
     string[] rosterIds
   }
-  ClientClass --|| ClassDetail
+  ClientClass:::foo ||--|| ClassDetail : owns
 ```
