@@ -52,7 +52,6 @@ erDiagram
    string userId FK
  }
  er[EquipmentRental_tbd]
- eq[EquipmentItem_tbd]
  ri[RosterItem]{
    string id PK
    string classId FK
@@ -91,7 +90,6 @@ erDiagram
  ri zero or many to one cd : belongs_to
  ct one or many to zero or many cd : belongs_to
  u one to zero or many er : has
- er one to one eq : has
  u one to zero or many ri : has
  u one to zero or many ct : has
 ```
