@@ -9,7 +9,7 @@ erDiagram
   cc[ClientClass]
   cd[ClassDetail] {
     string id PK
-    string classId cc:id
+    string classId cc
     string termId
     float price
     int capacity
