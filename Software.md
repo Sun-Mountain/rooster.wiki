@@ -23,6 +23,7 @@ erDiagram
  a zero or many to one u : belongs_to
  s zero or many to one u : belongs_to
  ca one to one u : belongs_to
+ ec one to one u : belongs_to
 ```
 
 ### Enums
