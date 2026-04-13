@@ -70,7 +70,10 @@ erDiagram
     string[] roster
   }
   ct[ClassTeacherProfile]
-  ri[RosterItem]
+  ri[RosterItem] {
+    string userId
+    string classId
+  }
   t[Term]
   u[User]
   cc only one to zero or many cd : has
