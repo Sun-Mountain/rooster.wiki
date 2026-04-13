@@ -12,16 +12,36 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 
 ```mermaid
 erDiagram
- a[Account]
- ca[ContactAddress]
- cc[ClientClass]
- cd[ClassTermDetails]
- ct[ClassTeacherProfile]
- ec[EmergencyContact]
- ri[RosterItem]
- s[Session]
- t[Term]
- u[User]
+ a[Account] {
+   string id PK
+ }
+ ca[ContactAddress]{
+   string id PK
+ }
+ cc[ClientClass]{
+   string id PK
+ }
+ cd[ClassTermDetails]{
+   string id PK
+ }
+ ct[ClassTeacherProfile]{
+   string id PK
+ }
+ ec[EmergencyContact]{
+   string id PK
+ }
+ ri[RosterItem]{
+   string id PK
+ }
+ s[Session]{
+   string id PK
+ }
+ t[Term]{
+   string id PK
+ }
+ u[User]{
+   string id PK
+ }
  a zero or many to one u : belongs_to
  s zero or many to one u : belongs_to
  ca one to one u : belongs_to
