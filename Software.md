@@ -21,12 +21,9 @@ erDiagram
     string[] teacherIds
     string[] rosterIds
   }
-  t[Term] {
-    string id PK
-  }
-  u[User] {
-    string id PK
-  }
+  t[Term]
+  u[User]
   cd only one to one cc : classId
-  cd only one to one t : has
+  cd only one to one t : termId
+  cd only one to zero or many u : teacherIds
 ```
