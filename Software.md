@@ -1,5 +1,8 @@
 # Architecture
 
+> **Important Note
+> Because of `mermaid.ai`'s restriction on certain words the `Class` table in the database will be referred to as `ClientClass`.
+
 ## Database
 
 ### ClassDetails
