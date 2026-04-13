@@ -91,7 +91,7 @@ erDiagram
  ct one or many to zero or many cd : belongs_to
  u one to zero or many er : has
  u one to zero or many ri : has
- u one to zero or many ct : has
+ u one to zero or one ct : has
 ```
 
 
@@ -140,5 +140,5 @@ erDiagram
  t one to zero or many cd : has
  cc one to zero or many cd : has
  u one to zero or many ri : has
- u one to zero or many ct : has
+ u one to zero or one ct : has
 ```
