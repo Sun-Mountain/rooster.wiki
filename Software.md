@@ -17,7 +17,7 @@ erDiagram
    string userId FK
    string accountId
    string providerId
-   string accessToken?
+   string accessToken
    string refreshToken
    string idToken
    DateTime accessTokenExpiresAt
