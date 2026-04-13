@@ -1,3 +1,5 @@
-| Color Swatch | HTML        | Speed              | Mass         |    
-|--------------|-------------|--------------------|--------------|
-| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_01_brown_red.png)  | Millimetre    | Kilometre per hour | Milligram    |
+| Color Swatch | Name        | Codes              |  
+|--------------|-------------|--------------------|
+| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_01_brown_red.png)
+| Brown Red
+| #9b2226ff |
