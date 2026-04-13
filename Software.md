@@ -41,10 +41,13 @@ erDiagram
    string id PK
    string name
    string description
-   ClassTermDetails[] classDetails
+   ClassTermDetails[] classDetails FK
  }
  cd[ClassTermDetails]{
    string id PK
+   ClientClass class FK
+   Term term FK
+ 
  }
  ct[ClassTeacherProfile]{
    string id PK
