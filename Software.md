@@ -29,5 +29,5 @@ erDiagram
   cd only one to one cc : has
   cd only one to one t : has
   cd only one to zero or many ct : has
-  u one to zero or one : belongs_to
+  ct zero or many to zero or one : belongs to
 ```
