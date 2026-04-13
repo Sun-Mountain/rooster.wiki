@@ -12,8 +12,8 @@ erDiagram
   }
   cd[ClassDetail] {
     string id PK
-    string classId FK
-    string termId FK
+    string classId
+    string termId
     float price
     int capacity
     string dayOfTheWeek
