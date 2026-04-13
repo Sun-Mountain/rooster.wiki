@@ -72,8 +72,8 @@ erDiagram
   ri[RosterItem]
   t[Term]
   u[User]
-  cd zero or many to only one cc : belongs_to
-  cd zero or many to only one t : belongs_to
+  cc only one to zero or many cd : has
+  cd only one to zero or many cc : has
   cd only one to zero or many ct : has
   ct zero or one to only one u : belongs_to
   cd only one to zero or many ri : has
