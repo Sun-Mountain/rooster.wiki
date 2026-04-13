@@ -19,6 +19,11 @@ erDiagram
    string providerId
    string accessToken
    string refreshToken
+   string idToken
+   DateTime accessTokenExpiresAt
+   DateTime refreshTokenExpiresAt
+   string scope
+   string password
  }
  ca[ContactAddress]{
    string id PK
