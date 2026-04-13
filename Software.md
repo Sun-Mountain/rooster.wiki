@@ -17,7 +17,7 @@ erDiagram
   cc[ClientClass] {
     string id PK
     string name
-    string description optional
+    string description "optional"
   }
 ```
 
