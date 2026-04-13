@@ -6,7 +6,10 @@
 
 ```mermaid
 erDiagram
-  cc[ClientClass]
+  cc[ClientClass] {
+    string id PK
+    strings[] classDetails
+  }
   cd[ClassDetail] {
     string id PK
     string classId FK
@@ -26,7 +29,7 @@ erDiagram
   }
   t[Term]
   u[User]
-  cd only one to one cc : has
+  cd only one to zero to many cc : belongs_to
   cd only one to one t : has
   cd only one to zero or many ct : has
   ct only one to zero or one u : belongs_to
