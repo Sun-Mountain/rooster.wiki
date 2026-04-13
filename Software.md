@@ -47,15 +47,16 @@ erDiagram
  }
  u[User]{
    string id PK
-   Session[] sessions
-   Account[] accounts
-   RosterItem[] classes
-   Role role
-   ContactAddress contact
-   EmergencyContact emergency
    string name
    string firstName
    string lastName
+   Role role
+   ContactAddress contact
+   EmergencyContact emergency
+   ClassTeacherProfile teacherProfile
+   Session[] sessions
+   Account[] accounts
+   RosterItem[] classes
  }
  a zero or many to one u : belongs_to
  s zero or many to one u : belongs_to
