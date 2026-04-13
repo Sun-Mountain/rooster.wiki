@@ -73,7 +73,7 @@ erDiagram
   t[Term]
   u[User]
   cc only one to zero or many cd : has
-  cd only one to zero or many cc : has
+  cc only one to zero or many t : has
   cd only one to zero or many ct : has
   ct zero or one to only one u : belongs_to
   cd only one to zero or many ri : has
