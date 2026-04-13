@@ -15,6 +15,10 @@ erDiagram
  a[Account] {
    string id PK
    string userId FK
+   string accountId
+   string providerId
+   string accessToken
+   string refreshToken
  }
  ca[ContactAddress]{
    string id PK
