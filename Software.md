@@ -104,6 +104,7 @@ erDiagram
     emergency EmergencyContact
     string pronouns
     string otherPronouns
+    Role role
     Session[] sessions
     Account[] accounts
   }
