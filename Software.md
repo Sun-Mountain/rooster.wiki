@@ -113,6 +113,7 @@ erDiagram
    string startTime
    string endTime
    string termSpecificDescription
+   ClassTeacherProfile[] teachers
  }
  ct[ClassTeacherProfile]{
    string id PK
