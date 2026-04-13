@@ -45,9 +45,14 @@ erDiagram
  }
  cd[ClassTermDetails]{
    string id PK
-   ClientClass class FK
-   Term term FK
- 
+   ClientClass classId FK
+   Term termId FK
+   float price
+   int capacity
+   string dayOfTheWeek
+   string startTime
+   string endTime
+   string termSpecificDescription
  }
  ct[ClassTeacherProfile]{
    string id PK
