@@ -47,6 +47,14 @@ erDiagram
  }
  u[User]{
    string id PK
+   Session[] sessions
+   Account[] accounts
+   Role role
+   ContactAddress contact
+   EmergencyContact emergency
+   string name
+   string firstName
+   string lastName
  }
  a zero or many to one u : belongs_to
  s zero or many to one u : belongs_to
