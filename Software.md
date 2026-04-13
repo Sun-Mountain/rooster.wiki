@@ -28,7 +28,7 @@ erDiagram
  ec one to one u : belongs_to
  t one to zero or many cd : has
  cc one to zero or many cd : has
- cd one to zero or many ri : has
+ ri zero or many to one cd : belongs_to
  ri zero or many to one u : belongs_to
  u one to zero or many ct : has
  ct one or many to zero or many cd : belongs_to
