@@ -50,6 +50,9 @@ erDiagram
    string name
    string firstName
    string lastName
+   string pronouns
+   string otherPronouns
+   string image
    Role role
    ContactAddress contact
    EmergencyContact emergency
