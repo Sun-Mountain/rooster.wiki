@@ -27,6 +27,14 @@ erDiagram
  }
  ca[ContactAddress]{
    string id PK
+   string street1
+   string street2
+   string city
+   string state
+   string country
+   string secondaryEmail
+   string phone
+   string preferredContact
    string userId FK
  }
  cc[ClientClass]{
