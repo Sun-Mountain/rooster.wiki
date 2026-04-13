@@ -102,8 +102,12 @@ erDiagram
   ec[EmergencyContact]
   s[Session]
   a[Account]
+  ct[ClassTeacherProfile]
+  ri[RosterItem]
   u only one to zero or one ca : has
   u only one to zero or one ec : has
+  u only one to zero or one ct : has
   s zero or many to only one u : belongs_to
   a zero or many to only one u : belongs_to
+  ri zero or many to only one u : belongs_to
 ```
