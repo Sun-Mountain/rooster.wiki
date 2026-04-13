@@ -1,6 +1,6 @@
 | Color Swatch | Name        | Codes              |  
 |--------------|-------------|--------------------|
-| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_01_brown_red.png) | Brown Red | #9b2226ff \ hsla(358, 64%, 37%, 1) |
+| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_01_brown_red.png) | Brown Red | #9b2226ff<br/><br/>hsla(358, 64%, 37%, 1) |
 
 
 
