@@ -27,6 +27,7 @@ erDiagram
     string name
     DateTime startDate
     DateTime endDate
+    TermStatus status
     classes[] ClassTermDetails
   }
   ts[TermStatus]
@@ -49,7 +50,6 @@ erDiagram
     string dayOfTheWeek
     string startTime
     string endTime
-    TermStatus status
     string[] teacherIds
     string[] roster
   }
