@@ -98,4 +98,8 @@ erDiagram
     Session[] sessions
     Account[] accounts
   }
+  ca[ContactAddress]
+  ec[EmergencyContact]
+  s[Session]
+  a[Account]
 ```
