@@ -55,8 +55,8 @@ erDiagram
    string phone
    string userId FK
  }
- er[EquipmentRental(tbd)]
- eq[EquipmentItem(tbd)]
+ er[EquipmentRental_tbd]
+ eq[EquipmentItem_tbd]
  ri[RosterItem]{
    string id PK
    string userId FK
