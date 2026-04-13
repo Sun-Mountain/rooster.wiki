@@ -12,12 +12,21 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 
 ### Class and Term
 
+```mermaid
+erDiagram
+  cc[ClientClass] {
+    string id PK
+    string name
+    string description optional
+  }
+```
+
 ### ClassDetails
 
 ```mermaid
 erDiagram
   cc[ClientClass]
-  cd[ClassDetail] {
+  cd[ClassTermDetails] {
     string id PK
     string classId
     string termId
