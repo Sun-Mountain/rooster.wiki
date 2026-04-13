@@ -6,6 +6,7 @@
 
 ```mermaid
 erDiagram
+  cc[ClientClass]
   cd[ClassDetail] {
     string id PK
     string classId FK
@@ -18,10 +19,14 @@ erDiagram
     string[] teacherIds
     string[] rosterIds
   }
-  cc[ClientClass]
+  ct[ClassTeacherProfile] {
+    string id PK
+    string classId
+    string teacherId
+  }
   t[Term]
   u[User]
   cd only one to one cc : classId
   cd only one to one t : termId
-  cd only one to zero or many u : teacherIds
+  cd only one to zero or many ct : teacherIds
 ```
