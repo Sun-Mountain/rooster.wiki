@@ -10,15 +10,15 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 
 ## Database
 
+### Enums
+
+| Role  |
+|-------|
+| USER  |
+| ADMIN |
+| SUPER |
+
 ### Class and Term
-```mermaid
-classDiagram
-  TermStatus {
-    LIVE
-    ENDED
-    DRAFT
-  }
-```
 
 ```mermaid
 erDiagram
