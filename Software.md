@@ -12,7 +12,7 @@ erDiagram
   cd[ClassDetail] {
     string id PK
     string classId FK
-    string termId
+    string termId FK
     float price
     int capacity
     string dayOfTheWeek
@@ -24,6 +24,10 @@ erDiagram
   t[Term] {
     string id PK
   }
+  u[User] {
+    string id PK
+  }
   cd ||--|| cc : has
   cd ||--|| t : has
+  cd ||--o{ u : belongs_to
 ```
