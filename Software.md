@@ -59,6 +59,7 @@ erDiagram
  eq[EquipmentItem_tbd]
  ri[RosterItem]{
    string id PK
+   string classId FK
    string userId FK
  }
  s[Session]{
