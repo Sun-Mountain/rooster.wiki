@@ -25,5 +25,5 @@ erDiagram
     string id PK
   }
   cd ||--|| cc : has
-  cd ||--|| cc : has
+  cd ||--|| t : has
 ```
