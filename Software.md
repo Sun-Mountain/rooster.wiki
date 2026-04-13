@@ -18,7 +18,7 @@ erDiagram
     string[] teacherIds
     string[] rosterIds
   }
-  CLASS {
+  CLASSes {
     string id
   }
 ```
