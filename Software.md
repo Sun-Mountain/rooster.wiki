@@ -24,7 +24,7 @@ erDiagram
  s zero or many to one u : belongs_to
  ca one to one u : belongs_to
  ec one to one u : belongs_to
- s one to zero or many cd : has
+ t one to zero or many cd : has
 ```
 
 ### Enums
