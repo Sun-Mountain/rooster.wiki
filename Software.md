@@ -63,12 +63,14 @@ erDiagram
    string name
    string firstName
    string lastName
-   string pronouns
-   string otherPronouns
-   string image
+   string email
+   boolean emailVerified
    Role role
    ContactAddress contact
    EmergencyContact emergency
+   string pronouns
+   string otherPronouns
+   string image
    ClassTeacherProfile teacherProfile
    Session[] sessions
    Account[] accounts
