@@ -19,6 +19,6 @@ erDiagram
     string[] rosterIds
   }
   CLASS {
-    string id PK
+    string id
   }
 ```
