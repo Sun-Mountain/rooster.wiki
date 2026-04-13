@@ -7,6 +7,6 @@
 ```mermaid
 erDiagram
   ClassDetails {
-    id  PK
+    PK  id
   }
 ```
