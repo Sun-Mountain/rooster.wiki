@@ -113,6 +113,11 @@ erDiagram
   }
   ec[EmergencyContact] {
     string id PK
+    string firstName
+    string lastName
+    string relationship
+    string phone
+    string userId
   }
   s[Session] {
     string id PK
