@@ -29,5 +29,5 @@ erDiagram
   }
   cd ||--o| cc : has
   cd ||--o| t : has
-  cd ||--o{ u:::can_have
+  cd ||--o{ u : has
 ```
