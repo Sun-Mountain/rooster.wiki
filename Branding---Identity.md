@@ -1,13 +1,13 @@
 | Color Swatch | Name        | Codes              |  
 |--------------|-------------|--------------------|
 | ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_01_brown_red.png) | Brown Red | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
-| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_02_oxidized_iron.png) | Brown Red | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
-| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_03_rusty_spic.png) | Brown Red | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
-| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_04_burnt_caramel.png) | Brown Red | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
-| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_05_golden_orange.png) | Brown Red | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
-| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_06_vanilla_custard.png) | Brown Red | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
-| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_07_pearl_aqua.png) | Brown Red | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
-| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_08_dark_cyan.png) | Brown Red | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
+| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_02_oxidized_iron.png) | Oxidized Iron | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
+| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_03_rusty_spic.png) | Rusty Spice | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
+| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_04_burnt_caramel.png) | Burnt Caramel | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
+| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_05_golden_orange.png) | Golden Orange | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
+| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_06_vanilla_custard.png) | Vanilla Custard | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
+| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_07_pearl_aqua.png) | Pearl Aqua | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
+| ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_08_dark_cyan.png) | Dark Cyan | #9b2226ff<br/>hsla(358, 64%, 37%, 1)<br />rgba(155, 34, 38, 1) |
 | ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_09_dark_teal.png) | Dark Teal | #005f73ff<br/>hsla(190, 100%, 23%, 1)<br />rrgba(0, 95, 115, 1) |
 | ![alt](https://github.com/Sun-Mountain/rooster/blob/main/public/swatch_10_ink_black.png) | Ink Black | #001219ff<br/>hsla(197, 100%, 5%, 1)<br />rgba(0, 18, 25, 1) |
 
