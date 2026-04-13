@@ -34,10 +34,10 @@ erDiagram
   }
   t[Term]
   u[User]
-  cc only one to zero or many cd : has
-  t only one to zero or many cd : has
+  cd zero or many to only one cc : belongs_to
+  cd zero or many to only one t : belongs_to
   cd only one to zero or many ct : has
-  u only one to zero or one ct : has
+  ct zero or one to only one u : belongs_to
   cd only one to zero or many r : has
   u only one to zero or many r : has
 ```
