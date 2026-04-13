@@ -10,6 +10,8 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 
 ## Database
 
+### Class (aka ClientClass) and Term
+
 ### ClassDetails
 
 ```mermaid
