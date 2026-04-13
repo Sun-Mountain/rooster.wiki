@@ -14,10 +14,15 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 
 ```mermaid
   classDiagram
-    class Triangle
-    class Rectangle {
-      double width
-      double height
+    class Role {
+      USER
+      ADMIN
+      SUPER
+    }
+    class TermStatus {
+      LIVE
+      ENDED
+      DRAFT
     }
 ```
 
