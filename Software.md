@@ -6,10 +6,12 @@
 
 ```mermaid
 erDiagram
-  cc[ClientClass]
+  cc[ClientClass] {
+    string id PK classId
+  }
   cd[ClassDetail] {
     string id PK
-    string classId FK "ClassClientId"
+    string classId FK
     string termId
     float price
     int capacity
