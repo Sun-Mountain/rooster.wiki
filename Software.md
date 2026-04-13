@@ -51,7 +51,7 @@ erDiagram
    string phone
    string userId FK
  }
- er[EquipmentRental_tbd]
+ er[EquipmentRental]
  ri[RosterItem]{
    string id PK
    string classId FK
