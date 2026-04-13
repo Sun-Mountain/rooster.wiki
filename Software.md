@@ -5,6 +5,9 @@
 ### Class Table Rename
 Because of `mermaid.ai`'s restriction on certain words the `Class` table in the database will be referred to as `ClientClass`.
 
+### Session vs. Term
+Because better-auth uses the `Session` table in the database, we use the `Term` database to refer to sessions managed by clients.
+
 ## Database
 
 ### ClassDetails
