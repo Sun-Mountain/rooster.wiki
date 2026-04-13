@@ -133,24 +133,7 @@ erDiagram
    TermStatus status
    ClassTermDetails[] classes FK
  }
- u[User]{
-   string id PK
-   string name
-   string firstName
-   string lastName
-   string email
-   boolean emailVerified
-   Role role
-   ContactAddress contact
-   EmergencyContact emergency
-   string pronouns
-   string otherPronouns
-   string image
-   ClassTeacherProfile teacherProfile
-   Session[] sessions
-   Account[] accounts
-   RosterItem[] classes
- }
+ u[User]
  ri zero or many to one cd : belongs_to
  ct one or many to zero or many cd : belongs_to
  t one to zero or many cd : has
