@@ -28,4 +28,5 @@ erDiagram
     string id PK
   }
   cd only one to one cc : has
+  cd only one to one t : has
 ```
