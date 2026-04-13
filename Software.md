@@ -49,6 +49,7 @@ erDiagram
    string id PK
    Session[] sessions
    Account[] accounts
+   RosterItem[] classes
    Role role
    ContactAddress contact
    EmergencyContact emergency
