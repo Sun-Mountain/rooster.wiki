@@ -14,9 +14,9 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 erDiagram
  a[Account] {
    string id PK
-   string userId FK
    string accountId
    string providerId
+   string userId FK
    string accessToken
    string refreshToken
    string idToken
