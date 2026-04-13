@@ -49,6 +49,10 @@ erDiagram
  }
  ec[EmergencyContact]{
    string id PK
+   string firstName
+   string lastName
+   string relationship
+   string phone
    string userId FK
  }
  ri[RosterItem]{
