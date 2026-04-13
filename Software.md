@@ -17,6 +17,7 @@ erDiagram
  cc[ClientClass]
  cd[ClassTermDetails]
  ec[EmergencyContact]
+ ri[RosterItem]
  s[Session]
  t[Term]
  u[User]
@@ -26,6 +27,7 @@ erDiagram
  u one to one ec : has
  t one to zero or many cd : has
  cc one to zero or many cd : has
+ cd one to zero or many ri : has
 ```
 
 ### Enums
