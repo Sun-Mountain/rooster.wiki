@@ -48,8 +48,14 @@ erDiagram
     string dayOfTheWeek
     string startTime
     string endTime
+    TermStatus status
     string[] teacherIds
     string[] roster
+  }
+  ts[TermStatus] {
+    LIVE
+    ENDED
+    DRAFT
   }
   ct[ClassTeacherProfile]
   ri[RosterItem]
