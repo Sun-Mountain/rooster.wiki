@@ -69,8 +69,13 @@ erDiagram
     string[] teacherIds
     string[] roster
   }
-  ct[ClassTeacherProfile]
+  ct[ClassTeacherProfile] {
+    string id PK
+    string[] classIds
+    string userId
+  }
   ri[RosterItem] {
+    string id PK
     string userId
     string classId
   }
