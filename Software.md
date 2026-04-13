@@ -4,7 +4,8 @@
 
 ### ClassDetails
 
-```mermaiderDiagram
+```mermaid
+erDiagram
     CAR {
         string registrationNumber
         string make
