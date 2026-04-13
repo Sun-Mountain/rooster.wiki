@@ -6,10 +6,7 @@
 
 ```mermaid
 erDiagram
-  cc[ClientClass] {
-    string id PK
-    strings[] classDetails
-  }
+  cc[ClientClass]
   cd[ClassDetail] {
     string id PK
     string classId
