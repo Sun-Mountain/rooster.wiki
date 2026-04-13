@@ -1,4 +1,1 @@
-| code  | color                                           |
-| :---- |:------------------------------------------------|
-| #0F0  | <span style="color:rgb(0,200,0)">&#9724;</span> |
-| #F00  | <span style="color:rgb(200,0,0)">&#9724;</span> |
+![#f03c15](https://via.placeholder.com/15/f03c15/f03c15.png) #f03c15
