@@ -58,8 +58,8 @@ erDiagram
   cc[ClientClass]
   cd[ClassTermDetails] {
     string id PK
-    string class "classId"
-    string term "termId"
+    string classId
+    string termId
     float price
     int capacity
     string dayOfTheWeek
@@ -108,7 +108,8 @@ erDiagram
     string zip
     string country
     string secondaryEmail
-    string street1
+    string preferredContact
+    string userId
   }
   ec[EmergencyContact] {
     string id PK
