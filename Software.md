@@ -58,13 +58,14 @@ erDiagram
   cc[ClientClass]
   cd[ClassTermDetails] {
     string id PK
-    string classId
-    string termId
+    string class "classId"
+    string term "termId"
     float price
     int capacity
     string dayOfTheWeek
     string startTime
     string endTime
+    string termSpecificDescription
     string[] teacherIds
     string[] roster
   }
@@ -100,6 +101,14 @@ erDiagram
   }
   ca[ContactAddress] {
     string id PK
+    string street1
+    string street2
+    string city
+    string state
+    string zip
+    string country
+    string secondaryEmail
+    string street1
   }
   ec[EmergencyContact] {
     string id PK
