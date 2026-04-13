@@ -35,7 +35,7 @@ erDiagram
   t[Term]
   u[User]
   cc only one to zero or many cd : has
-  cd only one to one t : has
+  t only one to zero or many cd : has
   cd only one to zero or many ct : has
   u only one to zero or one ct : has
   cd only one to zero or many r : has
