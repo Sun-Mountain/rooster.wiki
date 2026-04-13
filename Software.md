@@ -29,6 +29,11 @@ erDiagram
     DateTime endDate
     classes[] ClassTermDetails
   }
+  ts[TermStatus] {
+    LIVE
+    ENDED
+    DRAFT
+  }
   cd[ClassTermDetails]
   cc only one to zero or many cd : has
   t only one to zero or many cd : has
@@ -51,11 +56,6 @@ erDiagram
     TermStatus status
     string[] teacherIds
     string[] roster
-  }
-  ts[TermStatus] {
-    LIVE
-    ENDED
-    DRAFT
   }
   ct[ClassTeacherProfile]
   ri[RosterItem]
