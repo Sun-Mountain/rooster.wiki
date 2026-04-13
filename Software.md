@@ -6,7 +6,7 @@
 
 Here is a simple flow chart:
 
-```mermaiderDiagram
+erDiagram
     CAR {
         string registrationNumber
         string make
@@ -23,6 +23,3 @@ Here is a simple flow chart:
     classDef foo stroke:#f00
     classDef bar stroke:#0f0
     classDef foobar stroke:#00f
-
-  
-```
