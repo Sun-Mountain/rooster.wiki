@@ -6,7 +6,10 @@
 
 ```mermaid
 erDiagram
-  CLASSDETAILS {
+  Classes {
+    string id
+  }
+  ClassDetails {
     string id PK
     string classId
     string termId
@@ -17,8 +20,5 @@ erDiagram
     string endTime
     string[] teacherIds
     string[] rosterIds
-  }
-  CLASSes {
-    string id
   }
 ```
