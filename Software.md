@@ -46,6 +46,7 @@ erDiagram
  ct[ClassTeacherProfile]{
    string id PK
    string userId FK
+   string[] classIds FK
  }
  ec[EmergencyContact]{
    string id PK
