@@ -1,6 +1,8 @@
 # Architecture
 
-### Important Note: Class Table Rename
+## Important Notes
+
+### Class Table Rename
 Because of `mermaid.ai`'s restriction on certain words the `Class` table in the database will be referred to as `ClientClass`.
 
 ## Database
