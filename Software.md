@@ -25,6 +25,7 @@ erDiagram
  u one to one ca : has
  u one to one ec : has
  t one to zero or many cd : has
+ cc one to zero or many cd : has
 ```
 
 ### Enums
