@@ -28,7 +28,10 @@ erDiagram
     DateTime startDate
     DateTime endDate
     classes[] ClassTermDetails
-}
+  }
+  cd[ClassTermDetails]
+  cc only one to zero to many cd : has
+  t only one to zero to many cd : has
 ```
 
 ### ClassDetails
