@@ -27,6 +27,6 @@ erDiagram
   cd zero or many to only one t : belongs_to
   cd only one to zero or many ct : has
   ct zero or one to only one u : belongs_to
-  cd only one to zero or many r : has
+  cd only one to zero or many ri : has
   u only one to zero or many ri : has
 ```
