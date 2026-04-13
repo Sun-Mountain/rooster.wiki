@@ -97,6 +97,7 @@ erDiagram
  ri zero or many to one cd : belongs_to
  ct one or many to zero or many cd : belongs_to
  u one to zero or many er : has
+ er one to one eq : has
  t one to zero or many cd : has
  cc one to zero or many cd : has
  u one to zero or many ri : has
