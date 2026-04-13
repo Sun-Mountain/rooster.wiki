@@ -16,6 +16,7 @@ erDiagram
  ca[ContactAddress]
  cc[ClientClass]
  cd[ClassTermDetails]
+ ct[ClassTeacherProfile]
  ec[EmergencyContact]
  ri[RosterItem]
  s[Session]
@@ -29,6 +30,8 @@ erDiagram
  cc one to zero or many cd : has
  cd one to zero or many ri : has
  u one to zero or many ri : has
+ u one to zero or many ct : has
+ ct one or many to one cd : belongs_to
 ```
 
 ### Enums
