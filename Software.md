@@ -46,7 +46,7 @@ erDiagram
  ct[ClassTeacherProfile]{
    string id PK
    string userId FK
-   string[] classIds FK
+   ClientClass[] classIds FK
  }
  ec[EmergencyContact]{
    string id PK
@@ -78,7 +78,7 @@ erDiagram
    DateTime startDate
    DateTime endDate
    TermStatus status
-   ClassTermDetails[] classes
+   ClassTermDetails[] classes FK
  }
  u[User]{
    string id PK
