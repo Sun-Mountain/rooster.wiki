@@ -26,8 +26,8 @@ erDiagram
   }
   t[Term]
   u[User]
-  cd only one to one cc : classId
-  cd only one to one t : termId
-  cd : classId only one to zero or many ct : teacherIds
-  ct only one to one u : teacherId
+  cd only one to one cc : has
+  cd only one to one t : has
+  cd only one to zero or many ct : has
+  ct only one to one u : has
 ```
