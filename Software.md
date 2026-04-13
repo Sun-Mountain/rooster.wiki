@@ -98,10 +98,18 @@ erDiagram
     Session[] sessions
     Account[] accounts
   }
-  ca[ContactAddress]
-  ec[EmergencyContact]
-  s[Session]
-  a[Account]
+  ca[ContactAddress] {
+    string id PK
+  }
+  ec[EmergencyContact] {
+    string id PK
+  }
+  s[Session] {
+    string id PK
+  }
+  a[Account] {
+    string id PK
+  }
   ct[ClassTeacherProfile]
   ri[RosterItem]
   u only one to zero or one ca : has
