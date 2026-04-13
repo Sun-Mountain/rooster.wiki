@@ -25,6 +25,7 @@ erDiagram
   u[User] {
     string id PK
     strings[] classes
+  }
   cd only one to one cc : classId
   cd only one to one t : termId
   cd only one to zero or many u : teacherIds
