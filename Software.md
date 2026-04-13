@@ -30,8 +30,8 @@ erDiagram
     classes[] ClassTermDetails
   }
   cd[ClassTermDetails]
-  cc only one to zero to many cd : has
-  t only one to zero to many cd : has
+  cc only one to zero or many cd : has
+  t only one to zero or many cd : has
 ```
 
 ### ClassDetails
