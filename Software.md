@@ -80,6 +80,8 @@ erDiagram
   u only one to zero or many ri : has
 ```
 
+### User
+
 ```mermaid
 erDiagram
   u[User] {
