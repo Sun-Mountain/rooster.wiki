@@ -80,7 +80,7 @@ erDiagram
   u only one to zero or many ri : has
 ```
 
-### User
+### User, Account, Session
 
 ```mermaid
 erDiagram
@@ -91,5 +91,11 @@ erDiagram
     string lastName
     string email
     boolean emailVerified
+    contact ContactAddress
+    emergency EmergencyContact
+    string pronouns
+    string otherPronouns
+    Session[] sessions
+    Account[] accounts
   }
 ```
