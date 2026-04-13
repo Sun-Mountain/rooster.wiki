@@ -27,7 +27,5 @@ erDiagram
   u[User] {
     string id PK
   }
-  cd ||--o| cc : has
-  cd ||--o| t : has
-  cd ||--o{ u : has
+  cd only one to one cc : has
 ```
