@@ -129,9 +129,19 @@ erDiagram
   }
   s[Session] {
     string id PK
+    DateTime expiresAt
+    string token
+    string ipAddress
+    string userAgent
+    string userId
   }
   a[Account] {
     string id PK
+    string accountId
+    string providerId
+    string userId
+    string accessToken
+    string refreshToken
   }
   ct[ClassTeacherProfile]
   ri[RosterItem]
