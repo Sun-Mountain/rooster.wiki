@@ -22,16 +22,8 @@ erDiagram
     string[] teacherIds
     string[] rosterIds
   }
-  ct[ClassTeacherProfile] {
-    string id PK
-    string classId
-    string teacherId
-  }
-  r[Roster] {
-    string id PK
-    string detailsId
-    string studentId
-  }
+  ct[ClassTeacherProfile]
+  r[Roster]
   t[Term]
   u[User]
   cd zero or many to only one cc : belongs_to
