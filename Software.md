@@ -24,8 +24,8 @@ erDiagram
  u[User]
  a zero or many to one u : belongs_to
  s zero or many to one u : belongs_to
- u one to one ca : has
- u one to one ec : has
+ ca one to one u : belongs_to
+ ec one to one u : belongs_to
  t one to zero or many cd : has
  cc one to zero or many cd : has
  cd one to zero or many ri : has
