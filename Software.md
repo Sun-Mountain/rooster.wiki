@@ -39,6 +39,9 @@ erDiagram
  }
  cc[ClientClass]{
    string id PK
+   string name
+   string description
+   ClassTermDetails[] classDetails
  }
  cd[ClassTermDetails]{
    string id PK
