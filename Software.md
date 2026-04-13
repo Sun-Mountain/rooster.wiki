@@ -29,11 +29,7 @@ erDiagram
     DateTime endDate
     classes[] ClassTermDetails
   }
-  ts[TermStatus] {
-    LIVE
-    ENDED
-    DRAFT
-  }
+  ts[TermStatus]
   cd[ClassTermDetails]
   cc only one to zero or many cd : has
   t only one to zero or many cd : has
