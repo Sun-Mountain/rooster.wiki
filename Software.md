@@ -10,6 +10,20 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 
 ## Database
 
+```mermaid
+erDiagram
+ a[Account]
+ ca[ContactAddress]
+ cc[ClientClass]
+ cd[ClassTermDetails]
+ ec[EmergencyContact]
+ s[Session]
+ t[Term]
+ u[User]
+ a zero or many to one u : belongs_to
+ s zero or many to one u : belongs_to
+```
+
 ### Enums
 
 ```mermaid
