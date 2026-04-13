@@ -28,6 +28,7 @@ erDiagram
  t one to zero or many cd : has
  cc one to zero or many cd : has
  cd one to zero or many ri : has
+ u one to zero or many ri : has
 ```
 
 ### Enums
