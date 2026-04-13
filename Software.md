@@ -29,7 +29,8 @@ erDiagram
   }
   t[Term]
   u[User]
-  cd only one to zero or many cc : belongs_to
+  cc only one to zero or many cd : has
+  cd only one to only one cc : belongs_to
   cd only one to one t : has
   cd only one to zero or many ct : has
   ct only one to zero or one u : belongs_to
