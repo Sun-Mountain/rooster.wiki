@@ -18,6 +18,7 @@ erDiagram
     string id PK
     string name
     string description
+    classDetails[] ClassTermDetails
   }
   t[Term] {
     string id PK
@@ -26,6 +27,7 @@ erDiagram
     string name
     DateTime startDate
     DateTime endDate
+    classes[] ClassTermDetails
 }
 ```
 
