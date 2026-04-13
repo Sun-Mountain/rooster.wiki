@@ -27,7 +27,7 @@ erDiagram
   u[User] {
     string id PK
   }
-  cd ||--|| cc:::has
-  cd ||--|| t:::has
+  cd ||--| cc : owns
+  cd ||--|| t : owns
   cd ||--o{ u:::can_have
 ```
