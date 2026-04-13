@@ -72,6 +72,12 @@ erDiagram
  }
  t[Term]{
    string id PK
+   string name
+   string description
+   DateTime startDate
+   DateTime endDate
+   TermStatus status
+   ClassTermDetails[] classes
  }
  u[User]{
    string id PK
