@@ -14,9 +14,11 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 erDiagram
  a[Account] {
    string id PK
+   string userId FK
  }
  ca[ContactAddress]{
    string id PK
+   string userId FK
  }
  cc[ClientClass]{
    string id PK
@@ -26,15 +28,19 @@ erDiagram
  }
  ct[ClassTeacherProfile]{
    string id PK
+   string userId FK
  }
  ec[EmergencyContact]{
    string id PK
+   string userId FK
  }
  ri[RosterItem]{
    string id PK
+   string userId FK
  }
  s[Session]{
    string id PK
+   string userId FK
  }
  t[Term]{
    string id PK
