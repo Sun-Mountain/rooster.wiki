@@ -39,4 +39,5 @@ erDiagram
   cd only one to zero or many ct : has
   ct only one to zero or one u : belongs_to
   cd only one to zero or many r : has
+  u only one to zero or many r : has
 ```
