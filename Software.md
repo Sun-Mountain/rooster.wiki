@@ -19,5 +19,5 @@ erDiagram
     string[] teacherIds
     string[] rosterIds
   }
-  ClientClass:::foo ||--|| ClassDetail : allows
+  ClassDetail:::foo ||--|| ClientClass : requires
 ```
