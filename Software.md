@@ -14,13 +14,11 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 
 ```mermaid
   classDiagram
-  namespace Enums {
     class Triangle
     class Rectangle {
       double width
       double height
     }
-  }
 ```
 
 ### Class and Term
