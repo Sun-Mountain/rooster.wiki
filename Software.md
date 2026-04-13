@@ -30,7 +30,6 @@ erDiagram
     TermStatus status
     classes[] ClassTermDetails
   }
-  ts[TermStatus]
   cd[ClassTermDetails]
   cc only one to zero or many cd : has
   t only one to zero or many cd : has
