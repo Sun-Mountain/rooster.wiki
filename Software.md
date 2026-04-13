@@ -13,17 +13,17 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 ### Enums
 
 ```mermaid
-  classDiagram
-    class Role {
-      USER
-      ADMIN
-      SUPER
-    }
-    class TermStatus {
-      LIVE
-      ENDED
-      DRAFT
-    }
+classDiagram
+  class Role {
+    USER
+    ADMIN
+    SUPER
+  }
+  class TermStatus {
+    LIVE
+    ENDED
+    DRAFT
+  }
 ```
 
 ### Class and Term
