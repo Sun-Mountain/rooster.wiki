@@ -79,3 +79,15 @@ erDiagram
   cd only one to zero or many ri : has
   u only one to zero or many ri : has
 ```
+
+```mermaid
+erDiagram
+  u[User] {
+    string id PK
+    string name
+    string firstName
+    string lastName
+    string email
+    boolean emailVerified
+  }
+```
