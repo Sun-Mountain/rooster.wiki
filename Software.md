@@ -18,6 +18,12 @@ Because better-auth uses the `Session` table in the database, we use the `Term` 
 | ADMIN |
 | SUPER |
 
+| TermStatus |
+|------------|
+| LIVE       |
+| ENDED      |
+| DRAFT      |
+
 ### Class and Term
 
 ```mermaid
