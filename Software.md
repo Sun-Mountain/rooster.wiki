@@ -136,10 +136,10 @@ erDiagram
    ClassTermDetails[] classes FK
  }
  u[User]
- ri zero or many to one cd : belongs_to
- ct one or many to zero or many cd : belongs_to
- t one to zero or many cd : has
- cc one to zero or many cd : has
  u one to zero or many ri : has
  u one to zero or one ct : has
+ cd one to zero or many : has
+ cd zero or many to one or many ct : has
+ cd zero or many to one t : belongs_to
+ cd zero or many to one cc : belongs_to
 ```
