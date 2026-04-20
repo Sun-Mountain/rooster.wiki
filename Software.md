@@ -138,8 +138,8 @@ erDiagram
  u[User]
  u one to zero or many ri : has
  u one to zero or one ct : has
- cd one to zero or many ri : has
- cd zero or many to one or many ct : has
+ ri zero or many to one cd : belongs_to
+ ct one or many to zero or many cd : belongs_to
  cd zero or many to one t : belongs_to
  cd zero or many to one cc : belongs_to
 ```
