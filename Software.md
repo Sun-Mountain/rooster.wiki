@@ -142,5 +142,4 @@ erDiagram
  cc one to zero or many cd : has
  u one to zero or many ri : has
  u one to zero or one ct : has
- ri zero or many to one cd : belongs_to
 ```
