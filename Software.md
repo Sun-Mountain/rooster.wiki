@@ -51,7 +51,6 @@ erDiagram
    string phone
    string userId FK
  }
- er[EquipmentRental]
  ri[RosterItem]{
    string id PK
    string classId FK
@@ -89,7 +88,6 @@ erDiagram
  ec one to one u : belongs_to
  ri zero or many to one cd : belongs_to
  ct one or many to zero or many cd : belongs_to
- u one to zero or many er : has
  u one to zero or many ri : has
  u one to zero or one ct : has
 ```
