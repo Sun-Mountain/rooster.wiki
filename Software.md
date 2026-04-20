@@ -113,7 +113,8 @@ erDiagram
    string startTime
    string endTime
    string termSpecificDescription
-   ClassTeacherProfile[] teachers
+   ClassTeacherProfile[] teachers FK
+   Roster[] rosterItems FK
  }
  ct[ClassTeacherProfile]{
    string id PK
@@ -133,7 +134,6 @@ erDiagram
    DateTime endDate
    TermStatus status
    ClassTermDetails[] classes FK
-   Roster[] rosterItems FK
  }
  u[User]
  ri zero or many to one cd : belongs_to
