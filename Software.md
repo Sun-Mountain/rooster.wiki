@@ -133,6 +133,7 @@ erDiagram
    DateTime endDate
    TermStatus status
    ClassTermDetails[] classes FK
+   Roster[] rosterItems FK
  }
  u[User]
  ri zero or many to one cd : belongs_to
@@ -141,4 +142,5 @@ erDiagram
  cc one to zero or many cd : has
  u one to zero or many ri : has
  u one to zero or one ct : has
+ ri zero or many to one cd : belongs_to
 ```
