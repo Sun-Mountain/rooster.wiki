@@ -138,7 +138,7 @@ erDiagram
  u[User]
  u one to zero or many ri : has
  u one to zero or one ct : has
- cd one to zero or many : has
+ cd one to zero or many ri : has
  cd zero or many to one or many ct : has
  cd zero or many to one t : belongs_to
  cd zero or many to one cc : belongs_to
