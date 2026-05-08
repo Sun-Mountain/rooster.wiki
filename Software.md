@@ -125,7 +125,7 @@ erDiagram
  }
  ri[RosterItem]{
    string id PK
-   string classId FK
+   string classTermRosterId FK
    string userId FK
  }
  t[Term]{
