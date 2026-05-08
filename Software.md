@@ -107,12 +107,16 @@ erDiagram
    Term termId FK
    float price
    int capacity
+   string termSpecificDescription
+   ClassTeacherProfile[] teachers FK
+   Roster[] classTermRosters FK
+ }
+ ctr[ClassTermRoster] {
+   string id PK
    string dayOfTheWeek
    string startTime
    string endTime
-   string termSpecificDescription
-   ClassTeacherProfile[] teachers FK
-   Roster[] rosterItems FK
+   StudentRoster[] rosterItems FK
  }
  ct[ClassTeacherProfile]{
    string id PK
@@ -138,6 +142,7 @@ erDiagram
  cc one to zero or many cd : has
  cd one to zero or many ri : has
  cd zero or many to one ct : has
+ cd one to one or many ctr : has
  ri zero or many to one u : belongs_to
  ct zero or one to one u : belongs_to
 ```
