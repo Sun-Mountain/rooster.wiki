@@ -140,7 +140,7 @@ erDiagram
  u[User]
  t one to zero or many cd : has
  cc one to zero or many cd : has
- cd one to one or many ctr : has
+ ctr one to one or many ri : has
  cd zero or many to one ct : has
  cd one to one or many ctr : has
  ri zero or many to one u : belongs_to
