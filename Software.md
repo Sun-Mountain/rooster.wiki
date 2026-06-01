@@ -53,7 +53,7 @@ erDiagram
  }
  ri[RosterItem]{
    string id PK
-   string classTermRosterId FK
+   string classInstanceId FK
    string userId FK
  }
  s[Session]{
@@ -109,9 +109,9 @@ erDiagram
    int capacity
    string termSpecificDescription
    ClassTeacherProfile[] teachers FK
-   Roster[] classTermRosters FK
+   Roster[] classInstances FK
  }
- ctr[ClassTermRoster] {
+ ctr[ClassInstance] {
    string id PK
    string dayOfTheWeek
    string startTime
@@ -125,7 +125,7 @@ erDiagram
  }
  ri[RosterItem]{
    string id PK
-   string classTermRosterId FK
+   string classInstanceId FK
    string userId FK
  }
  t[Term]{
