@@ -37,7 +37,7 @@ erDiagram
    string preferredContact
    string userId FK
  }
- cd[ClassTermDetails]
+ cd[classTermDetails]
  ct[ClassTeacherProfile]{
    string id PK
    string userId FK
@@ -99,7 +99,7 @@ erDiagram
    string id PK
    string name
    string description
-   ClassTermDetails[] classDetails FK
+   ClassInstam=nces[] classDetails FK
  }
  cd[ClassTermDetails]{
    string id PK
@@ -109,9 +109,9 @@ erDiagram
    int capacity
    string termSpecificDescription
    ClassTeacherProfile[] teachers FK
-   Roster[] classInstances FK
+   ClassInstances[] classInstances FK
  }
- ctr[ClassInstance] {
+ ci[ClassInstance] {
    string id PK
    string dayOfTheWeek
    string startTime
@@ -140,9 +140,9 @@ erDiagram
  u[User]
  t one to zero or many cd : has
  cc one to zero or many cd : has
- ctr one to zero or many ri : has
+ ci one to zero or many ri : has
  cd zero or many to one ct : has
- cd one to one or many ctr : has
+ cd one to one or many ci : has
  ri zero or many to one u : belongs_to
  ct zero or one to one u : belongs_to
 ```
