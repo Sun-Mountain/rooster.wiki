@@ -99,7 +99,7 @@ erDiagram
    string id PK
    string name
    string description
-   ClassInstam=nces[] classDetails FK
+   ClassTermDetails[] classDetails FK
  }
  cd[ClassTermDetails]{
    string id PK
